@@ -49,7 +49,7 @@ function Navbar() {
         Aurea Kitchen
       </a>
       <div className="hidden md:flex items-center gap-6">
-        {['Filosofia', 'Metodo', 'Esperienze'].map((item) => (
+        {['Philosophy', 'Method', 'Experiences'].map((item) => (
           <a
             key={item}
             href={`#${item.toLowerCase()}`}
@@ -61,11 +61,11 @@ function Navbar() {
           </a>
         ))}
         <a
-          href="#prenota"
+          href="#book"
           className="btn-magnetic px-5 py-2 rounded-full bg-ottone text-marmo text-sm font-sans font-semibold tracking-wide"
         >
           <span className="btn-fill bg-espresso rounded-full" />
-          <span className="relative z-10">Prenota</span>
+          <span className="relative z-10">Book Now</span>
         </a>
       </div>
     </nav>
@@ -115,25 +115,25 @@ function Hero() {
       {/* Content */}
       <div className="hero-text relative z-10 max-w-4xl px-8 pb-24 md:px-16 md:pb-32">
         <p className="font-sans text-sm md:text-base font-medium tracking-[0.25em] text-ottone uppercase mb-4">
-          Alta Cucina Esperienziale
+          Experiential Haute Cuisine
         </p>
         <h1 className="font-sans text-3xl md:text-5xl font-light text-marmo leading-tight mb-2">
-          L'eccellenza ridefinisce
+          Excellence redefines
         </h1>
         <h1 className="font-serif italic text-6xl md:text-[8rem] font-bold text-marmo leading-[0.9] mb-8">
-          il gusto.
+          taste.
         </h1>
         <p className="font-sans text-marmo/70 text-base md:text-lg max-w-lg mb-8 leading-relaxed">
-          Ingredienti rari, tecniche d'avanguardia, esperienze gastronomiche che
-          trasformano ogni piatto in un'opera d'arte.
+          Rare ingredients, avant-garde techniques, gastronomic experiences that
+          transform every dish into a work of art.
         </p>
         <a
-          href="#prenota"
+          href="#book"
           className="btn-magnetic inline-flex items-center gap-3 px-8 py-4 rounded-full bg-ottone text-espresso font-sans font-semibold text-base tracking-wide"
         >
           <span className="btn-fill bg-marmo rounded-full" />
           <span className="relative z-10 flex items-center gap-3">
-            Prenota un'esperienza
+            Book an Experience
             <ArrowRight size={18} />
           </span>
         </a>
@@ -219,13 +219,13 @@ function SpreadVideo() {
       <div className="spread-text absolute inset-0 flex flex-col items-center justify-end pb-24 md:pb-32 px-8 z-10">
         <div className="bg-espresso/40 backdrop-blur-md rounded-[2rem] px-10 py-8 max-w-2xl flex flex-col items-center">
           <p className="font-mono text-xs text-ottone tracking-[0.3em] uppercase mb-4">
-            Il momento della verità
+            The Moment of Truth
           </p>
           <h2 className="font-serif italic text-5xl md:text-7xl lg:text-8xl text-marmo text-center leading-tight mb-4">
-            L'esplosione<br />dei sapori.
+            Explosive<br />like taste.
           </h2>
           <p className="font-sans text-marmo/70 text-base md:text-lg max-w-md text-center">
-            Ogni piatto è un'opera che si rivela, strato dopo strato.
+            Every dish is a masterpiece that reveals itself, layer after layer.
           </p>
         </div>
       </div>
@@ -239,8 +239,8 @@ function SpreadVideo() {
 ───────────────────────────────────────────── */
 function ShufflerCard() {
   const [order, setOrder] = useState([0, 1, 2])
-  const labels = ['Tartufo Bianco d\'Alba', 'Zafferano Iraniano', 'Wagyu A5 Giapponese']
-  const descs = ['Raccolto a mano nelle Langhe', 'Filamenti selezionati uno a uno', 'Marmorizzazione perfetta, taglio certificato']
+  const labels = ['Alba White Truffle', 'Iranian Saffron', 'Japanese Wagyu A5']
+  const descs = ['Hand-harvested in the Langhe hills', 'Filaments selected one by one', 'Perfect marbling, certified cut']
 
   useEffect(() => {
     const interval = setInterval(() => {
@@ -257,10 +257,10 @@ function ShufflerCard() {
     <div className="bg-marmo border border-lino rounded-[2rem] p-8 shadow-lg relative overflow-hidden h-full">
       <div className="flex items-center gap-2 mb-2">
         <ChefHat size={18} className="text-ottone" />
-        <span className="font-mono text-xs text-espresso/50 tracking-wider uppercase">Selezione Ingredienti</span>
+        <span className="font-mono text-xs text-espresso/50 tracking-wider uppercase">Ingredient Selection</span>
       </div>
-      <h3 className="font-sans text-xl font-bold text-espresso mb-1">Ingredienti Rari</h3>
-      <p className="font-sans text-sm text-espresso/60 mb-6">Da produttori esclusivi nel mondo</p>
+      <h3 className="font-sans text-xl font-bold text-espresso mb-1">Rare Ingredients</h3>
+      <p className="font-sans text-sm text-espresso/60 mb-6">From exclusive producers worldwide</p>
 
       <div className="relative h-48">
         {order.map((idx, pos) => (
@@ -290,11 +290,11 @@ function ShufflerCard() {
 ───────────────────────────────────────────── */
 function TypewriterCard() {
   const messages = [
-    '▸ Sous-vide a 56.5°C per 72 ore — cottura perfetta',
-    '▸ Fermentazione lattica — profondità umami attivata',
-    '▸ Affumicatura a freddo con legno di ciliegio giapponese',
-    '▸ Sferificazione inversa — consistenza calibrata a 0.3mm',
-    '▸ Maturazione controllata — 45 giorni in camera sterile',
+    '▸ Sous-vide at 56.5°C for 72 hours — perfect cook',
+    '▸ Lactic fermentation — umami depth activated',
+    '▸ Cold smoking with Japanese cherry wood',
+    '▸ Reverse spherification — texture calibrated to 0.3mm',
+    '▸ Controlled aging — 45 days in sterile chamber',
   ]
   const [lines, setLines] = useState([])
   const [currentMsg, setCurrentMsg] = useState('')
@@ -333,10 +333,10 @@ function TypewriterCard() {
     <div className="bg-marmo border border-lino rounded-[2rem] p-8 shadow-lg h-full">
       <div className="flex items-center gap-2 mb-2">
         <Flame size={18} className="text-ottone" />
-        <span className="font-mono text-xs text-espresso/50 tracking-wider uppercase">Laboratorio Tecnico</span>
+        <span className="font-mono text-xs text-espresso/50 tracking-wider uppercase">Technical Lab</span>
       </div>
-      <h3 className="font-sans text-xl font-bold text-espresso mb-1">Tecnica d'Avanguardia</h3>
-      <p className="font-sans text-sm text-espresso/60 mb-6">Precisione molecolare, risultati straordinari</p>
+      <h3 className="font-sans text-xl font-bold text-espresso mb-1">Avant-Garde Technique</h3>
+      <p className="font-sans text-sm text-espresso/60 mb-6">Molecular precision, extraordinary results</p>
 
       <div className="flex items-center gap-2 mb-4">
         <span className="w-2 h-2 rounded-full bg-ottone pulse-dot" />
@@ -363,7 +363,7 @@ function TypewriterCard() {
    Esperienze immersive
 ───────────────────────────────────────────── */
 function SchedulerCard() {
-  const days = ['D', 'L', 'M', 'M', 'G', 'V', 'S']
+  const days = ['S', 'M', 'T', 'W', 'T', 'F', 'S']
   const [activeDay, setActiveDay] = useState(-1)
   const [cursorPos, setCursorPos] = useState({ x: -20, y: -20 })
   const [showCursor, setShowCursor] = useState(false)
@@ -398,10 +398,10 @@ function SchedulerCard() {
     <div className="bg-marmo border border-lino rounded-[2rem] p-8 shadow-lg h-full relative">
       <div className="flex items-center gap-2 mb-2">
         <Wine size={18} className="text-ottone" />
-        <span className="font-mono text-xs text-espresso/50 tracking-wider uppercase">Calendario Esperienze</span>
+        <span className="font-mono text-xs text-espresso/50 tracking-wider uppercase">Experience Calendar</span>
       </div>
-      <h3 className="font-sans text-xl font-bold text-espresso mb-1">Esperienze Immersive</h3>
-      <p className="font-sans text-sm text-espresso/60 mb-6">Serate degustazione, chef's table, menu segreti</p>
+      <h3 className="font-sans text-xl font-bold text-espresso mb-1">Immersive Experiences</h3>
+      <p className="font-sans text-sm text-espresso/60 mb-6">Tasting evenings, chef's table, secret menus</p>
 
       <div ref={gridRef} className="relative">
         {/* Cursor SVG */}
@@ -441,7 +441,7 @@ function SchedulerCard() {
               : 'bg-espresso/5 text-espresso/30'
           }`}
         >
-          {saved ? <><Check size={14} /> Esperienza Prenotata</> : 'Seleziona data'}
+          {saved ? <><Check size={14} /> Experience Booked</> : 'Select date'}
         </button>
       </div>
     </div>
@@ -471,9 +471,9 @@ function Features() {
   return (
     <section ref={sectionRef} id="features" className="px-6 md:px-16 py-24 md:py-32">
       <div className="text-center mb-16">
-        <p className="font-mono text-xs text-ottone tracking-[0.3em] uppercase mb-3">Il nostro metodo</p>
+        <p className="font-mono text-xs text-ottone tracking-[0.3em] uppercase mb-3">Our Method</p>
         <h2 className="font-serif text-4xl md:text-5xl font-bold text-espresso">
-          Tre pilastri dell'eccellenza
+          Three Pillars of Excellence
         </h2>
       </div>
       <div className="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto">
@@ -519,7 +519,7 @@ function Philosophy() {
   return (
     <section
       ref={sectionRef}
-      id="filosofia"
+      id="philosophy"
       className="relative py-32 md:py-44 overflow-hidden"
     >
       {/* Dark background */}
@@ -535,16 +535,16 @@ function Philosophy() {
 
       <div className="relative z-10 max-w-5xl mx-auto px-8 md:px-16">
         <p className="font-sans text-lg md:text-xl text-marmo/50 leading-relaxed mb-8">
-          {splitWords('La maggior parte della ristorazione si concentra su:')}
+          {splitWords('Most of the restaurant industry focuses on:')}
           <br />
-          {splitWords('volume, efficienza, standardizzazione.', 'text-marmo/60')}
+          {splitWords('volume, efficiency, standardization.', 'text-marmo/60')}
         </p>
         <p className="font-serif italic text-4xl md:text-6xl lg:text-7xl text-marmo leading-tight">
-          {splitWords('Noi ci concentriamo su:')}
+          {splitWords('We focus on:')}
           <br />
-          <span className="reveal-word inline-block text-ottone">unicità,</span>{' '}
-          <span className="reveal-word inline-block text-ottone">materia prima,</span>{' '}
-          <span className="reveal-word inline-block text-marmo">emozione.</span>
+          <span className="reveal-word inline-block text-ottone">uniqueness,</span>{' '}
+          <span className="reveal-word inline-block text-ottone">raw materials,</span>{' '}
+          <span className="reveal-word inline-block text-marmo">emotion.</span>
         </p>
       </div>
     </section>
@@ -712,11 +712,11 @@ function Protocol() {
   }, [])
 
   return (
-    <section ref={sectionRef} id="metodo" className="relative bg-espresso">
+    <section ref={sectionRef} id="method" className="relative bg-espresso">
       <div className="text-center pt-24 pb-8 px-6">
-        <p className="font-mono text-xs text-ottone tracking-[0.3em] uppercase mb-3">Il percorso</p>
+        <p className="font-mono text-xs text-ottone tracking-[0.3em] uppercase mb-3">The Journey</p>
         <h2 className="font-serif text-4xl md:text-5xl font-bold text-marmo">
-          Il Protocollo Aurea
+          The Aurea Protocol
         </h2>
       </div>
 
@@ -725,8 +725,8 @@ function Protocol() {
           <div className="protocol-inner">
             <ProtocolCard
               step="01"
-              title="Selezione"
-              desc="Ogni ingrediente viene selezionato personalmente dai nostri chef. Visitiamo i produttori, valutiamo la stagionalità, scegliamo solo l'eccellenza assoluta."
+              title="Selection"
+              desc="Every ingredient is personally selected by our chefs. We visit producers, evaluate seasonality, and choose only absolute excellence."
             >
               <RotatingGeometry />
             </ProtocolCard>
@@ -737,8 +737,8 @@ function Protocol() {
           <div className="protocol-inner">
             <ProtocolCard
               step="02"
-              title="Trasformazione"
-              desc="Le tecniche di alta cucina molecolare incontrano la tradizione italiana. Ogni piatto è calibrato al grammo, alla temperatura, al secondo."
+              title="Transformation"
+              desc="Molecular haute cuisine techniques meet Italian tradition. Every dish is calibrated to the gram, the temperature, the second."
             >
               <LaserScan />
             </ProtocolCard>
@@ -749,8 +749,8 @@ function Protocol() {
           <div className="protocol-inner">
             <ProtocolCard
               step="03"
-              title="Esperienza"
-              desc="Ogni cena è uno spettacolo. Scenografia, musica, illuminazione e servizio creano un viaggio sensoriale completo e irripetibile."
+              title="Experience"
+              desc="Every dinner is a performance. Set design, music, lighting, and service create a complete and unrepeatable sensory journey."
             >
               <ECGWave />
             </ProtocolCard>
@@ -768,41 +768,41 @@ function Pricing() {
   const sectionRef = useRef(null)
   const plans = [
     {
-      name: 'Essenziale',
+      name: 'Essential',
       price: '€ 280',
-      unit: 'a persona',
+      unit: 'per person',
       features: [
-        'Menu degustazione 5 portate',
-        'Abbinamento vini selezionati',
-        'Ingredienti stagionali premium',
-        'Briefing dello chef',
+        '5-course tasting menu',
+        'Selected wine pairing',
+        'Premium seasonal ingredients',
+        'Chef briefing',
       ],
       featured: false,
     },
     {
       name: 'Performance',
       price: '€ 520',
-      unit: 'a persona',
+      unit: 'per person',
       features: [
-        'Menu degustazione 9 portate',
-        'Vini rari e annate pregiate',
-        'Ingredienti esclusivi globali',
-        'Chef\'s table privato',
-        'Esperienza multisensoriale',
+        '9-course tasting menu',
+        'Rare wines & vintage selections',
+        'Exclusive global ingredients',
+        'Private chef\'s table',
+        'Multi-sensory experience',
       ],
       featured: true,
     },
     {
       name: 'Enterprise',
-      price: 'Su misura',
-      unit: 'evento completo',
+      price: 'Bespoke',
+      unit: 'full event',
       features: [
-        'Menu interamente personalizzato',
-        'Sommelier dedicato',
-        'Location e scenografia privata',
-        'Chef stellato a domicilio',
-        'Regia eventi e coordinamento',
-        'Servizio fotografico incluso',
+        'Fully customized menu',
+        'Dedicated sommelier',
+        'Private venue & set design',
+        'Michelin-starred chef at your location',
+        'Event direction & coordination',
+        'Photography service included',
       ],
       featured: false,
     },
@@ -827,11 +827,11 @@ function Pricing() {
   }, [])
 
   return (
-    <section ref={sectionRef} id="esperienze" className="px-6 md:px-16 py-24 md:py-32">
+    <section ref={sectionRef} id="experiences" className="px-6 md:px-16 py-24 md:py-32">
       <div className="text-center mb-16">
-        <p className="font-mono text-xs text-ottone tracking-[0.3em] uppercase mb-3">Le esperienze</p>
+        <p className="font-mono text-xs text-ottone tracking-[0.3em] uppercase mb-3">The Experiences</p>
         <h2 className="font-serif text-4xl md:text-5xl font-bold text-espresso">
-          Scegli la tua serata
+          Choose Your Evening
         </h2>
       </div>
       <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
@@ -866,7 +866,7 @@ function Pricing() {
               }`}
             >
               <span className={`btn-fill rounded-full ${plan.featured ? 'bg-marmo' : 'bg-ottone'}`} />
-              <span className="relative z-10">Prenota ora</span>
+              <span className="relative z-10">Book Now</span>
             </a>
           </div>
         ))}
@@ -901,7 +901,7 @@ function CTASection() {
   return (
     <section
       ref={sectionRef}
-      id="prenota"
+      id="book"
       className="relative py-32 md:py-44 overflow-hidden"
     >
       <div className="absolute inset-0 bg-espresso" />
@@ -914,14 +914,14 @@ function CTASection() {
       />
       <div className="cta-content relative z-10 text-center max-w-3xl mx-auto px-8">
         <p className="font-mono text-xs text-ottone tracking-[0.3em] uppercase mb-4">
-          Inizio di un viaggio
+          The Beginning of a Journey
         </p>
         <h2 className="font-serif italic text-5xl md:text-7xl text-marmo mb-6">
-          Prenota la tua esperienza
+          Book Your Experience
         </h2>
         <p className="font-sans text-marmo/60 text-lg mb-10 leading-relaxed">
-          Ogni serata è limitata a 12 coperti. Scegli la data, e lascia che
-          il viaggio abbia inizio.
+          Each evening is limited to 12 seats. Choose your date, and let
+          the journey begin.
         </p>
         <a
           href="#"
@@ -929,7 +929,7 @@ function CTASection() {
         >
           <span className="btn-fill bg-marmo rounded-full" />
           <span className="relative z-10 flex items-center gap-3">
-            Prenota un'esperienza
+            Book an Experience
             <ArrowRight size={20} />
           </span>
         </a>
@@ -949,15 +949,15 @@ function Footer() {
         <div className="md:col-span-1">
           <h4 className="font-serif text-2xl font-bold text-marmo mb-2">Aurea Kitchen</h4>
           <p className="font-sans text-sm text-marmo/40 leading-relaxed">
-            Dove l'alta cucina diventa esperienza. Ogni piatto un'opera, ogni serata un viaggio.
+            Where haute cuisine becomes experience. Every dish a masterpiece, every evening a journey.
           </p>
         </div>
 
         {/* Nav */}
         <div>
-          <h5 className="font-sans text-xs text-marmo/30 tracking-widest uppercase mb-4">Navigazione</h5>
+          <h5 className="font-sans text-xs text-marmo/30 tracking-widest uppercase mb-4">Navigation</h5>
           <ul className="space-y-2">
-            {['Filosofia', 'Metodo', 'Esperienze', 'Prenota'].map((item) => (
+            {['Philosophy', 'Method', 'Experiences', 'Book'].map((item) => (
               <li key={item}>
                 <a href={`#${item.toLowerCase()}`} className="font-sans text-sm text-marmo/60 hover:text-ottone transition-colors lift">
                   {item}
@@ -969,20 +969,20 @@ function Footer() {
 
         {/* Contact */}
         <div>
-          <h5 className="font-sans text-xs text-marmo/30 tracking-widest uppercase mb-4">Contatti</h5>
+          <h5 className="font-sans text-xs text-marmo/30 tracking-widest uppercase mb-4">Contact</h5>
           <ul className="space-y-2 font-sans text-sm text-marmo/60">
             <li>info@aureakitchen.it</li>
             <li>+39 02 8900 1234</li>
             <li>Via Monte Napoleone, 8</li>
-            <li>20121 Milano, Italia</li>
+            <li>20121 Milan, Italy</li>
           </ul>
         </div>
 
         {/* Legal */}
         <div>
-          <h5 className="font-sans text-xs text-marmo/30 tracking-widest uppercase mb-4">Legale</h5>
+          <h5 className="font-sans text-xs text-marmo/30 tracking-widest uppercase mb-4">Legal</h5>
           <ul className="space-y-2">
-            {['Privacy Policy', 'Termini & Condizioni', 'Cookie Policy'].map((item) => (
+            {['Privacy Policy', 'Terms & Conditions', 'Cookie Policy'].map((item) => (
               <li key={item}>
                 <a href="#" className="font-sans text-sm text-marmo/60 hover:text-ottone transition-colors lift">
                   {item}
@@ -996,12 +996,12 @@ function Footer() {
       {/* Status bar */}
       <div className="border-t border-marmo/10 pt-6 flex flex-col md:flex-row items-center justify-between gap-4">
         <p className="font-mono text-[10px] text-marmo/30">
-          © 2026 Aurea Kitchen. Tutti i diritti riservati.
+          © 2026 Aurea Kitchen. All rights reserved.
         </p>
         <div className="flex items-center gap-2">
           <span className="w-2 h-2 rounded-full bg-green-500 pulse-dot" />
           <span className="font-mono text-[10px] text-marmo/30 tracking-widest">
-            SISTEMA OPERATIVO · ONLINE
+            SYSTEM OPERATIONAL · ONLINE
           </span>
         </div>
       </div>
